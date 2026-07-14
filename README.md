@@ -12,7 +12,7 @@
 
 ### 👩‍💻 Sobre Mim
 
-Sou acadêmica do 4º semestre de **Tecnologia em Sistemas para a Internet no IFES** (Instituto Federal do Espírito Santo).
+Sou acadêmica do 5º semestre de **Tecnologia em Sistemas para a Internet no IFES** (Instituto Federal do Espírito Santo).
 
 Meu grande objetivo é aplicar minhas habilidades em **UX/UI e Front-End** para construir aplicações intuitivas e responsivas. Acredito que um bom código precisa vir acompanhado de uma excelente experiência de uso.
 
